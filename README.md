@@ -1,4 +1,7 @@
 # Interactive System Management Menu
+**Team Members:**
+- Hufsah (FA24-BCS-038)
+- Teammate Name (FA24-BCS-XXX)
 
 A text-based system management menu written in **Bash**. The script shows a numbered menu, the user types a number and presses Enter, and the script does that job. It can show live system information, list and search processes, kill a process safely, and view or search log files. After every action it returns to the menu and only stops when the user chooses Exit. No graphical interface is used. Everything runs inside the terminal.
 
